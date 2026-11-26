@@ -1,0 +1,3 @@
+Hello, this is the source file.
+This data will be copied.
+File handling in C++.

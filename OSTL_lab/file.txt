@@ -1,0 +1,4 @@
+C++ is a powerful programming language.
+This is a sample text file.
+It contains multiple lines of text.
+Each line has several words and characters.
